@@ -18,7 +18,7 @@ AWS Career Launchpad 경북대학교 PBL, GenAI 서비스 트랙 2팀, 2026.11
 
 </div>
 
-https://github.com/user-attachments/assets/78393eee-7883-4389-a138-96b5c926b5e5
+https://github.com/user-attachments/assets/6364c7bd-faf8-4358-9bd7-138726e176f0
 
 ---
 
